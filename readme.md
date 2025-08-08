@@ -1,4 +1,4 @@
-# LyraRemote
+# Lyra-Remote
 
 Dump of my research when reverse engineering an ActiveX D&R Lyra mixer remote control application, to make a clone that can run on a modern OS.
 
